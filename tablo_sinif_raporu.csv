@@ -1,0 +1,7 @@
+,precision,recall,f1-score,support
+Defans,0.948,0.94,0.944,1274.0
+Forvet,0.871,0.737,0.798,733.0
+Orta saha,0.825,0.898,0.86,1402.0
+accuracy,0.879,0.879,0.879,0.879
+macro avg,0.881,0.858,0.867,3409.0
+weighted avg,0.881,0.879,0.878,3409.0

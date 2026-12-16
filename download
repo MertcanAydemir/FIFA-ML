@@ -1,0 +1,8 @@
+# Veri dosyası Kaggle'dan indirilir, depoya eklenmez
+players_22.csv
+*.zip
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
